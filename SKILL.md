@@ -14,8 +14,9 @@ Every session follows the same loop. Do not skip steps.
 **On session start:**
 
 1. Read `MISSION.md`, `NOTES.md`, and scan `./learning-records/` to load state.
-2. **Recall warm-up**: if learning records exist, open with 2-3 quick retrieval questions drawn from past records - prioritising the oldest records not recently tested, and any past misconceptions. Spaced retrieval is the single highest-leverage act in learning; teaching without it produces exposure, not retention.
+2. **Recall warm-up**: if learning records exist, open with 2-3 quick retrieval questions drawn from past records. Pick records in this priority order: records last marked `forgotten`, then records never tested, then the longest-untested ones (see the retention tracking section of LEARNING-RECORD-FORMAT.md). Spaced retrieval is the single highest-leverage act in learning; teaching without it produces exposure, not retention.
 3. Based on warm-up performance: if something was forgotten, re-teach it briefly before anything new (and mark the relevant record superseded if the understanding was lost). If recall is solid, proceed to the next lesson in the zone of proximal development.
+4. **Stamp the results**: update the frontmatter of every record you tested with today's date, the result, and the streak (format in LEARNING-RECORD-FORMAT.md). This is what makes the next session's warm-up selection computable instead of guesswork.
 
 **On session end:**
 

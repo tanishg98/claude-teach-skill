@@ -41,6 +41,27 @@ Write one when any of these is true:
 - Anything already captured tersely in [[GLOSSARY.md]] as a term definition. Don't duplicate.
 - Session-by-session activity logs. Learning records are not a journal — they are decision-grade insights.
 
+## Retention tracking
+
+The session warm-up (see [SKILL.md](./SKILL.md)) tests old records and stamps the result into frontmatter:
+
+```md
+---
+last-tested: 2026-06-11
+recall: recalled   # or: forgotten
+streak: 2          # consecutive successful recalls
+---
+```
+
+Selection rules for the next warm-up:
+
+1. Records marked `recall: forgotten` come first. A miss means the gap was too long.
+2. Records with no `last-tested` come next. Never tested means never proven retained.
+3. Then the oldest `last-tested` dates.
+4. A streak of 2 or more has earned a longer gap: skip the record until everything else has had a turn.
+
+Lazy by design: records without these fields are simply treated as never tested. No migration needed.
+
 ## Supersession
 
 When a later record contradicts an earlier one (the user's understanding deepened or corrected), mark the old record `Status: superseded by LR-NNNN` rather than deleting it. The history of how understanding evolved is itself useful signal.
